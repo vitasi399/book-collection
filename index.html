@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книжковий Рай</title>
+
+    <!-- Шрифти -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Загальні стилі */
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            color: #8fbc8f;
+            background: #eaeaea;
+            font-size: 16px;
+        }
+
+        /* MAIN */
+        .section-main {
+            background: #7FA7D1;
+            padding-top: 40px;
+            padding-bottom: 120px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .section-main-logo {
+            width: 160px;
+        }
+
+        .section-main-title {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: #fff;
+            font-family: 'Lora', serif;
+            font-size: 55px;
+            font-weight: 700;
+        }
+
+        .section-main-subtitle {
+            margin-bottom: 40px;
+            color: #fff;
+            font-size: 22px;
+        }
+
+        .section-main-button {
+            background: #284B71;
+            border: none;
+            border-radius: 25px;
+            color: #fff;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 12px 30px;
+            cursor: pointer;
+        }
+
+        /* SECOND SECTION */
+        .second-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 100px 50px;
+        }
+
+        .second-section-img {
+            width: 500px;
+            border: 5px solid #D6E0EB;
+            border-radius: 20px;
+        }
+
+        .second-section-info {
+            margin-left: 30px;
+            max-width: 600px;
+        }
+
+        /* Заголовки секцій */
+        .section-subtitle {
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #172330;
+            font-size: 18px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .section-title {
+            margin-top: 0;
+            margin-bottom: 40px;
+            color: #284B71;
+            font-size: 32px;
+            font-weight: 700;
+            text-transform: capitalize;
+        }
+
+        .second-section-text {
+            margin: 30px 0;
+            color: #1E3753;
+            font-size: 18px;
+        }
+
+        .second-section-name {
+            color: #38509E;
+            text-transform: capitalize;
+        }
+
+        .second-section-name2 {
+            color: #3E73AD;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        /* THIRD SECTION */
+        .third-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: #D6E0EB;
+            padding: 100px 0;
+        }
+
+        .third-section-books {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        .third-section-book {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 10px 20px;
+        }
+
+        .book-img {
+            height: 200px;
+        }
+
+        .book-title {
+            margin-top: 10px;
+            margin-bottom: 5px;
+            color: #1E3753;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .book-author {
+            margin: 2px 0;
+            color: #3E73AD;
+        }
+
+        .book-price {
+            margin: 0;
+            color: #38509E;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        /* FOOTER */
+        .footer {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: #437DBC;
+            padding: 100px 0;
+        }
+
+        .footer-title {
+            color: #fff;
+        }
+
+        .footer-text {
+            width: 600px;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #1E3753;
+            font-size: 20px;
+        }
+
+        .footer-text-main {
+            color: #fff;
+        }
+
+        .footer-form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .form-title {
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #fff;
+            font-weight: 700;
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        .form-input {
+            width: 400px;
+            height: 40px;
+            margin-bottom: 10px;
+            padding: 0 10px;
+            background: #38509E;
+            color: #fff;
+            border: 1px solid #fff;
+            border-radius: 8px;
+        }
+
+        .footer-button {
+            margin-top: 30px;
+            padding: 10px 20px;
+            background: #8E9FD7;
+            color: #fff;
+            font-weight: 700;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<main class="section-main">
+    <img class="section-main-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6BtYqxE8ns1CVw4r9ryDhCyrshYv9uDDhDw&s" alt="логотип">
+    <h1 class="section-main-title">Книжковий Рай</h1>
+    <h2 class="section-main-subtitle">Відкрий для себе наступну чудову книгу</h2>
+    <button class="section-main-button" type="button">Дізнатися більше</button>
+</main>
+
+<section class="second-section">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOqQ8voubX6ZGll_yGD0uzIUa_VnBbCEjl-Q&s" alt="бібліотека" class="second-section-img">
+
+    <div class="second-section-info">
+        <h3 class="section-subtitle">ЛАСКАВО ПРОСИМО ДО КНИЖКОВОГО РАЮ</h3>
+        <h3 class="section-title">Про нашу бібліотеку</h3>
+
+        <p class="second-section-text">
+            Ласкаво просимо до нашої бібліотеки, де ви знайдете широкий вибір книг для будь-якого віку та вподобань.
+            Приходьте та насолоджуйтеся читанням у затишній атмосфері.
+        </p>
+
+        <p class="second-section-name">
+            <span class="second-section-name2">Матеко Мар'яна</span> – Засновниця Книжкового Раю
+        </p>
+    </div>
+</section>
+
+<section class="third-section">
+    <h3 class="section-subtitle">РЕКОМЕНДОВАНІ КНИГИ</h3>
+    <h3 class="section-title">Наша колекція</h3>
+
+    <div class="third-section-books">
+
+        <div class="third-section-book">
+            <img src="https://static.yakaboo.ua/media/catalog/product/i/m/img628_1_82.jpg" alt="книга 1" class="book-img">
+            <h4 class="book-title">Дівчина онлайн</h4>
+            <p class="book-author">Зої Заґґ</p>
+            <p class="book-price">350 грн</p>
+        </div>
+
+        <div class="third-section-book">
+            <img src="https://booktop.com.ua/wp-content/uploads/2024/07/posibnik-z-ubivstva-dlya-horoshoyi-divchinki.jpg" alt="книга 2" class="book-img">
+            <h4 class="book-title">Посібник з убивства для хорошої дівчинки</h4>
+            <p class="book-author">Голлі Джексон</p>
+            <p class="book-price">400 грн</p>
+        </div>
+
+        <div class="third-section-book">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH3h-Y06s_hKG5MMU2qHuz7iRXDM1JbOlL293M2tMkXQ&s=10" alt="книга 3" class="book-img">
+            <h4 class="book-title">Страшні дівчата</h4>
+            <p class="book-author">Юганна Ліндбек</p>
+            <p class="book-price">250 грн</p>
+        </div>
+
+        <div class="third-section-book">
+            <img src="https://images.prom.ua/5659706856_w1280_h640_5659706856.jpg" alt="книга 4" class="book-img">
+            <h4 class="book-title">Набридливі Дівчата</h4>
+            <p class="book-author">Юганна Ліндбек</p>
+            <p class="book-price">250 грн</p>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <h3 class="section-title footer-title">КНИЖКОВИЙ РАЙ</h3>
+    <h3 class="section-title footer-title">Приєднуйтесь до нашої спільноти</h3>
+
+    <p class="footer-text">
+        <span class="footer-text-main">
+            Підпишіться на нашу розсилку, щоб отримувати останні новини про новинки, ексклюзивні пропозиції та багато іншого.
+        </span><br>
+        Для запитів, будь ласка, зв'яжіться з нами за номером (+380) 123-456-789
+    </p>
+
+    <form action="" class="footer-form">
+        <p class="form-title">Ім'я</p>
+        <input type="text" id="name" class="form-input">
+
+        <p class="form-title">Електронна пошта</p>
+        <input type="email" id="email" class="form-input">
+
+        <p class="form-title">Телефон</p>
+        <input type="tel" id="phone" class="form-input">
+
+        <button class="footer-button">Підписатися</button>
+    </form>
+</footer>
+
+</body>
+</html>
+
+
